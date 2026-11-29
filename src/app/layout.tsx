@@ -9,10 +9,10 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
-  applicationName: "NOVA Formula Student",
+  applicationName: "Nova Formula Student",
   title: {
-    default: "NOVA Formula Student",
-    template: "%s | NOVA Formula Student",
+    default: "Nova Formula Student",
+    template: "%s | Nova Formula Student",
   },
   description:
     "Equipa de Fórmula Student da FCT NOVA - Projectamos, construímos e competimos por toda a Europa. Conheça os nossos automóveis inovadores, equipa e competições.",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     "Carro de corrida",
     "Racing car",
   ],
-  authors: [{ name: "NOVA Formula Student" }],
-  creator: "NOVA Formula Student",
-  publisher: "NOVA Formula Student",
+  authors: [{ name: "Nova Formula Student" }],
+  creator: "Nova Formula Student",
+  publisher: "Nova Formula Student",
   formatDetection: {
     email: false,
     telephone: false,
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pt_PT",
-    url: "https://nfs-website-nine.vercel.app",
-    siteName: "NOVA Formula Student",
-    title: "NOVA Formula Student - Equipa de Fórmula Student da FCT NOVA",
+    url: "https://nfs-website-nine.vercel.app/pt",
+    siteName: "Nova Formula Student",
+    title: "Nova Formula Student - Equipa de Fórmula Student da FCT NOVA",
     description:
       "Equipa de Fórmula Student da FCT NOVA - Projectamos, construímos e competimos por toda a Europa com automóveis inovadores.",
     images: [
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NOVA Formula Student",
+    title: "Nova Formula Student",
     description:
       "Equipa de Fórmula Student da FCT NOVA - Automóveis inovadores",
   },
@@ -89,15 +89,15 @@ export default function RootLayout({
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "NOVA Formula Student",
-    url: "https://nfs-website-nine.vercel.app",
+    name: "Nova Formula Student",
+    url: "https://nfs-website-nine.vercel.app/pt",
     logo: "https://nfs-website-nine.vercel.app/images/logo.png",
     description:
       "Equipa de Fórmula Student da FCT NOVA - Projectamos, construímos e competimos por toda a Europa com automóveis inovadores.",
     foundingDate: "2015",
     location: {
       "@type": "Place",
-      name: "NOVA Formula Student - Hangar 2, Faculdade de Ciências e Tecnologia, 2829-516 Caparica, Portugal",
+      name: "Nova Formula Student - Hangar 2, Faculdade de Ciências e Tecnologia, 2829-516 Caparica, Portugal",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Hangar 2, Faculdade de Ciências e Tecnologia",

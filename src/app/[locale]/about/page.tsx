@@ -11,25 +11,43 @@ import {
 import { Badge } from "@/components/ui/badge";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title: "About - Nova Formula Student",
-  description:
-    "Conheça a história, missão e estrutura da Nova Fórmula Student. Uma equipa de estudantes da FCT NOVA dedicada à inovação em automóveis elétricos e engenharia.",
-  keywords: [
-    "Sobre",
-    "Formula Student",
-    "Fórmula Student",
-    "Nova Formula Student",
-    "Nova Fórmula Student",
-    "NFS",
-    "FCT NOVA",
-    "Equipa",
-    "Missão",
-    "Engenharia",
-    "Inovação",
-    "Automóvel elétrico",
-  ],
-};
+const BASE_URL = "https://nfs-website-nine.vercel.app";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const pagePath = `/${locale}/about`;
+
+  return {
+    title: "About - Nova Formula Student",
+    description:
+      "Conheça a história, missão e estrutura da Nova Fórmula Student. Uma equipa de estudantes da FCT NOVA dedicada à inovação em automóveis elétricos e engenharia.",
+    keywords: [
+      "Sobre",
+      "Formula Student",
+      "Fórmula Student",
+      "Nova Formula Student",
+      "Nova Fórmula Student",
+      "NFS",
+      "FCT NOVA",
+      "Equipa",
+      "Missão",
+      "Engenharia",
+      "Inovação",
+      "Automóvel elétrico",
+    ],
+    alternates: {
+      canonical: `${BASE_URL}${pagePath}`,
+      languages: {
+        "pt-PT": `${BASE_URL}/pt/about`,
+        "en-US": `${BASE_URL}/en/about`,
+      },
+    },
+  };
+}
 
 const staticEvents = [
   { key: "business_plan", points: 75 },

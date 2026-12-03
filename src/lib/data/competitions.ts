@@ -54,7 +54,7 @@ const ev01Competitions: CarCompetitions = {
         {
           title: "Dynamic Events",
           results: [
-            { category: "", placement: "Unfortunately, in the days leading up to the competition, an issue arose with the NOVA EV-Ol's inverter that rendered the vehicle inoperable. Since then, we have been working closely with the supplier to expedite a resolution. Consequently, we were unable to participate in the FSPT dynamic events." },
+            { category: "", placement: "Unfortunately, in the days leading up to the competition, an issue arose with the NOVA EV-O1's inverter that rendered the vehicle inoperable. Since then, we have been working closely with the supplier to expedite a resolution. Consequently, we were unable to participate in the FSPT dynamic events." },
           ],
         },
       ],

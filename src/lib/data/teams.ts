@@ -35,7 +35,6 @@ const img = (folder: string, fileName: string) => `${SUPABASE_URL}/${folder}/${f
 
 /* ============================================================
    NOVA EV01 — 24/25
-   Source: "Membros NFS — Lista 24/25" (all teams except "Fenix")
    ============================================================ */
 const ev01_2425: TeamSeason = {
   seasonLabel: "24/25",
@@ -44,9 +43,11 @@ const ev01_2425: TeamSeason = {
       title: "board",
       members: [
         { name: "Mariana Santos", role: "team-leader", imageSrc: img("ev01/24-25", "mariana-santos") },
+        { name: "Diogo Peixe",     role: "team-leader", imageSrc: img("ev01/24-25", "diogo-peixe") },
         { name: "Afonso Dinis",   role: "technical-director", imageSrc: img("ev01/24-25", "afonso-dinis") },
         { name: "Mariana Inácio", role: "project-manager", imageSrc: img("ev01/24-25", "mariana-inacio") },
         { name: "João Balbino",   role: "finance", imageSrc: img("ev01/24-25", "joao-balbino") },
+        { name: "Tomás Sousa",    role: "bs-director", imageSrc: img("ev01/24-25", "tomas-sousa") },
       ],
     },
     {
@@ -56,9 +57,10 @@ const ev01_2425: TeamSeason = {
         { name: "Ângela Rodrigues",    role: "member", imageSrc: img("ev01/24-25", "angela-rodrigues") },
         { name: "Cristiano Almeida",   role: "member", imageSrc: img("ev01/24-25", "cristiano-almeida") },
         { name: "Francisco Rodrigues", role: "member", imageSrc: img("ev01/24-25", "francisco-rodrigues") },
-        { name: "Mário Fonseca",       role: "member", imageSrc: img("ev01/24-25", "mario-fonseca") },
+        { name: "Mário Fonseca",       role: "dep-leader", imageSrc: img("ev01/24-25", "mario-fonseca") },
         { name: "Miguel Lourenço",     role: "member", imageSrc: img("ev01/24-25", "miguel-lourenco") },
         { name: "Tomás Pinto",         role: "member", imageSrc: img("ev01/24-25", "tomas-pinto") },
+        { name: "João Gaspar",         role: "member", imageSrc: img("ev01/24-25", "joao-gaspar") },
       ],
     },
     {
@@ -70,25 +72,31 @@ const ev01_2425: TeamSeason = {
         { name: "Joaquim Nascimento", role: "member", imageSrc: img("ev01/24-25", "joaquim-nascimento") },
         { name: "Pedro Fidalgo",      role: "member", imageSrc: img("ev01/24-25", "pedro-fidalgo") },
         { name: "Rafael Jordão",      role: "member", imageSrc: img("ev01/24-25", "rafael-jordao") },
+        { name: "João Rodrigues",     role: "member", imageSrc: img("ev01/24-25", "joao-rodrigues") },
       ],
     },
     {
       title: "vehicle-dynamics",
       members: [
         { name: "Gonçalo Ribeiro",   role: "dep-leader", imageSrc: img("ev01/24-25", "goncalo-ribeiro") },
+        { name: "André Amorim",      role: "member", imageSrc: img("ev01/24-25", "andre-amorim") },
         { name: "José Paúl Marques", role: "member", imageSrc: img("ev01/24-25", "jose-paul-marques") },
         { name: "Manuel Santos",     role: "member", imageSrc: img("ev01/24-25", "manuel-santos") },
+        { name: "Sergiu Nica",       role: "member", imageSrc: img("ev01/24-25", "sergiu-nica") },
       ],
     },
     {
       title: "suspension",
       members: [
         { name: "Vasco Louro",      role: "dep-leader", imageSrc: img("ev01/24-25", "vasco-louro") },
-        { name: "Gonçalo Coelho",   role: "member", imageSrc: img("ev01/24-25", "goncalo-coelho") },
+        { name: "Gonçalo Coelho",   role: "dep-leader", imageSrc: img("ev01/24-25", "goncalo-coelho") },
+        { name: "Guilherme Faria",  role: "member", imageSrc: img("ev01/24-25", "guilherme-faria") },
         { name: "Guilherme Gamito", role: "member", imageSrc: img("ev01/24-25", "guilherme-gamito") },
         { name: "João Barroso",     role: "member", imageSrc: img("ev01/24-25", "joao-barroso") },
+        { name: "João Carvalho",    role: "member", imageSrc: img("ev01/24-25", "joao-carvalho") },
         { name: "Pedro Marçal",     role: "member", imageSrc: img("ev01/24-25", "pedro-marcal") },
         { name: "Pedro Marques",    role: "member", imageSrc: img("ev01/24-25", "pedro-marques") },
+        { name: "Ricardo Ferreira", role: "member", imageSrc: img("ev01/24-25", "ricardo-ferreira") },
       ],
     },
     {
@@ -107,6 +115,7 @@ const ev01_2425: TeamSeason = {
         { name: "André Lopes",    role: "member", imageSrc: img("ev01/24-25", "andre-lopes") },
         { name: "Jaime Ferreira", role: "member", imageSrc: img("ev01/24-25", "jaime-ferreira") },
         { name: "Miguel Torres",  role: "member", imageSrc: img("ev01/24-25", "miguel-torres") },
+        { name: "Rodrigo Bugalhão", role: "member", imageSrc: img("ev01/24-25", "rodrigo-bugalhao") },
         { name: "Tiago Mega",     role: "member", imageSrc: img("ev01/24-25", "tiago-mega") },
         { name: "Tomás Pedreira", role: "member", imageSrc: img("ev01/24-25", "tomas-pedreira") },
       ],
@@ -124,11 +133,14 @@ const ev01_2425: TeamSeason = {
         { name: "Ricardo Cascais",     role: "member", imageSrc: img("ev01/24-25", "ricardo-cascais") },
         { name: "Rodrigo Mendão",      role: "member", imageSrc: img("ev01/24-25", "rodrigo-mendao") },
         { name: "Simão Narciso",       role: "member", imageSrc: img("ev01/24-25", "simao-narciso") },
+        { name: "Gustavo Guido",       role: "member", imageSrc: img("ev01/24-25", "gustavo-guido") },
       ],
     },
     {
       title: "marketing",
       members: [
+        { name: "Rita Mendes",   role: "dep-leader", imageSrc: img("ev01/24-25", "rita-mendes") },
+        { name: "Antonio Oliveira", role: "member", imageSrc: img("ev01/24-25", "antonio-oliveira") },
         { name: "Daniel Nunes",  role: "member", imageSrc: img("ev01/24-25", "daniel-nunes") },
         { name: "Diogo Gouveia", role: "member", imageSrc: img("ev01/24-25", "diogo-gouveia") },
         { name: "Mariana Neves", role: "member", imageSrc: img("ev01/24-25", "mariana-neves") },
@@ -139,11 +151,13 @@ const ev01_2425: TeamSeason = {
     {
       title: "logistics",
       members: [
-        { name: "Mariana Ribeiro",    role: "dep-leader", imageSrc: img("ev01/24-25", "mariana-ribeiro") },
+        { name: "Maria Borges",       role: "dep-leader", imageSrc: img("ev01/24-25", "maria-borges") },
+        { name: "Mariana Ribeiro",    role: "member", imageSrc: img("ev01/24-25", "mariana-ribeiro") },
         { name: "Diogo Algarvio",     role: "member", imageSrc: img("ev01/24-25", "diogo-algarvio") },
         { name: "Gabriela Gonçalves", role: "member", imageSrc: img("ev01/24-25", "gabriela-goncalves") },
+        { name: "Lourenço Lopes",     role: "member", imageSrc: img("ev01/24-25", "lourenco-lopes") },
         { name: "Madalena Silva",     role: "member", imageSrc: img("ev01/24-25", "madalena-silva") },
-        { name: "Maria Borges",       role: "member", imageSrc: img("ev01/24-25", "maria-borges") },
+        { name: "Simão Antunes",      role: "member", imageSrc: img("ev01/24-25", "simao-antunes") },
         { name: "Vitor Raimundo",     role: "member", imageSrc: img("ev01/24-25", "vitor-raimundo") },
       ],
     },
@@ -161,16 +175,18 @@ const ev01_2425: TeamSeason = {
       title: "corporate-relations",
       members: [
         { name: "Tomás Sousa",   role: "dep-leader", imageSrc: img("ev01/24-25", "tomas-sousa") },
+        { name: "Leonor Viegas", role: "member", imageSrc: img("ev01/24-25", "leonor-viegas") },
         { name: "Duarte Amaral", role: "member", imageSrc: img("ev01/24-25", "duarte-amaral") },
         { name: "Enzo Moreira",  role: "member", imageSrc: img("ev01/24-25", "enzo-moreira") },
         { name: "Martim Costa",  role: "member", imageSrc: img("ev01/24-25", "martim-costa") },
+        { name: "Vasco Gouveia", role: "member", imageSrc: img("ev01/24-25", "vasco-gouveia") },
       ],
     },
   ],
 };
 
 /* ============================================================
-   NOVA EV01 — 25/26  (unchanged, already correct)
+   NOVA EV01 — 25/26  
    ============================================================ */
 const ev01_2526: TeamSeason = {
   seasonLabel: "25/26",
@@ -308,7 +324,6 @@ const ev01_2526: TeamSeason = {
 
 /* ============================================================
    FS FENIX EVO — 23/24
-   Source: "Lista de Membros FSFCT" (23/24)
    ============================================================ */
 const fenixEvo_2324: TeamSeason = {
   seasonLabel: "23/24",
@@ -316,9 +331,11 @@ const fenixEvo_2324: TeamSeason = {
     {
       title: "board",
       members: [
-        { name: "Ricardo Cutileiro", role: "team-leader", imageSrc: img("fenixevo/23-24", "ricardo-cutileiro") },
-        { name: "João Balbino",      role: "technical-director", imageSrc: img("fenixevo/23-24", "joao-balbino") },
-        { name: "Sergiu Nica",       role: "bs-director", imageSrc: img("fenixevo/23-24", "sergiu-nica") },
+        { name: "Ricardo Cutileiro", role: "project-manager", imageSrc: img("fenixevo/23-24", "ricardo-cutileiro") },
+        { name: "João Balbino",   role: "team-leader", imageSrc: img("fenixevo/23-24", "joao-balbino") },
+        { name: "Miguel Pereira", role: "technical-director", imageSrc: img("fenixevo/23-24", "miguel-pereira") },
+        { name: "Sergiu Nica",    role: "bs-director", imageSrc: img("fenixevo/23-24", "sergiu-nica") },
+        { name: "Tomás Sousa",    role: "bs-director", imageSrc: img("fenixevo/23-24", "tomas-sousa") },
       ],
     },
     {
@@ -327,16 +344,21 @@ const fenixEvo_2324: TeamSeason = {
         { name: "Afonso Dinis",        role: "dep-leader", imageSrc: img("fenixevo/23-24", "afonso-dinis") },
         { name: "Ângela Rodrigues",    role: "member", imageSrc: img("fenixevo/23-24", "angela-rodrigues") },
         { name: "Francisco Rodrigues", role: "member", imageSrc: img("fenixevo/23-24", "francisco-rodrigues") },
+        { name: "João Gaspar",         role: "member", imageSrc: img("fenixevo/23-24", "joao-gaspar") },
+        { name: "Diogo Peixe",         role: "member", imageSrc: img("fenixevo/23-24", "diogo-peixe") },
+        { name: "Miguel Lourenço",     role: "member", imageSrc: img("fenixevo/23-24", "miguel-lourenco") },
+        { name: "Mário Fonseca",       role: "member", imageSrc: img("fenixevo/23-24", "mario-fonseca") },
       ],
     },
     {
       title: "chassis-suspension",
       members: [
-        { name: "Miguel Pereira", role: "dep-leader", imageSrc: img("fenixevo/23-24", "miguel-pereira") },
+        { name: "João Rodrigues", role: "dep-leader", imageSrc: img("fenixevo/23-24", "joao-rodrigues") },
         { name: "Mariana Inácio", role: "member", imageSrc: img("fenixevo/23-24", "mariana-inacio") },
         { name: "Rafael Jordão",  role: "member", imageSrc: img("fenixevo/23-24", "rafael-jordao") },
-        { name: "Diogo Fortes",   role: "member", imageSrc: img("fenixevo/23-24", "diogo-fortes") },
-        { name: "João Rodrigues", role: "member", imageSrc: img("fenixevo/23-24", "joao-rodrigues") },
+        { name: "Carlos Barbosa", role: "member", imageSrc: img("fenixevo/23-24", "carlos-barbosa") },
+        { name: "Manuel Santos",  role: "member", imageSrc: img("fenixevo/23-24", "manuel-santos") },
+        { name: "Martim Matias",  role: "member", imageSrc: img("fenixevo/23-24", "martim-matias") },
       ],
     },
     {
@@ -346,8 +368,7 @@ const fenixEvo_2324: TeamSeason = {
         { name: "Francisco Jorge",  role: "member", imageSrc: img("fenixevo/23-24", "francisco-jorge") },
         { name: "Rafael Rato",      role: "member", imageSrc: img("fenixevo/23-24", "rafael-rato") },
         { name: "Laura Galvão",     role: "member", imageSrc: img("fenixevo/23-24", "laura-galvao") },
-        { name: "Leonor Ribeiro",   role: "member", imageSrc: img("fenixevo/23-24", "leonor-ribeiro") },
-        { name: "Daniel Rodrigues", role: "member", imageSrc: img("fenixevo/23-24", "daniel-rodrigues") },
+        { name: "Mariana Santos",   role: "member", imageSrc: img("fenixevo/23-24", "mariana-santos") },
       ],
     },
     {
@@ -357,8 +378,8 @@ const fenixEvo_2324: TeamSeason = {
         { name: "Miguel Caldeirinha", role: "member", imageSrc: img("fenixevo/23-24", "miguel-caldeirinha") },
         { name: "Tiago Mega",         role: "member", imageSrc: img("fenixevo/23-24", "tiago-mega") },
         { name: "Inês Monteiro",      role: "member", imageSrc: img("fenixevo/23-24", "ines-monteiro") },
-        { name: "João Cruz",          role: "member", imageSrc: img("fenixevo/23-24", "joao-cruz") },
         { name: "Rodrigo Mendão",     role: "member", imageSrc: img("fenixevo/23-24", "rodrigo-mendao") },
+        { name: "David Amaral",       role: "member", imageSrc: img("fenixevo/23-24", "david-amaral") },
       ],
     },
     {
@@ -370,36 +391,39 @@ const fenixEvo_2324: TeamSeason = {
     {
       title: "logistics",
       members: [
-        { name: "Diogo Algarvio",  role: "dep-leader", imageSrc: img("fenixevo/23-24", "diogo-algarvio") },
-        { name: "Mariana Ribeiro", role: "member", imageSrc: img("fenixevo/23-24", "mariana-ribeiro") },
-        { name: "Inês Marques",    role: "member", imageSrc: img("fenixevo/23-24", "ines-marques") },
+        { name: "Mariana Ribeiro",    role: "dep-leader", imageSrc: img("fenixevo/23-24", "mariana-ribeiro") },
+        { name: "Madalena Silva",     role: "member", imageSrc: img("fenixevo/23-24", "madalena-silva") },
+        { name: "Vitor Raimundo",     role: "member", imageSrc: img("fenixevo/23-24", "vitor-raimundo") },
+        { name: "Gabriela Gonçalves", role: "member", imageSrc: img("fenixevo/23-24", "gabriela-goncalves") },
+        { name: "João Barroso",       role: "member", imageSrc: img("fenixevo/23-24", "joao-barroso") },
+        { name: "Martim Costa",       role: "member", imageSrc: img("fenixevo/23-24", "martim-costa") },
       ],
     },
     {
       title: "marketing",
       members: [
         { name: "Jaime Ferreira", role: "dep-leader", imageSrc: img("fenixevo/23-24", "jaime-ferreira") },
-        { name: "Tomás Pereira",  role: "member", imageSrc: img("fenixevo/23-24", "tomas-pereira") },
-        { name: "Diogo Gouveia",  role: "member", imageSrc: img("fenixevo/23-24", "diogo-gouveia") },
-        { name: "Mariana Gomes",  role: "member", imageSrc: img("fenixevo/23-24", "mariana-gomes") },
         { name: "Miguel Santos",  role: "member", imageSrc: img("fenixevo/23-24", "miguel-santos") },
         { name: "João Garcia",    role: "member", imageSrc: img("fenixevo/23-24", "joao-garcia") },
+        { name: "Tomás Pratas",   role: "member", imageSrc: img("fenixevo/23-24", "tomas-pratas") },
         { name: "Pedro Matos",    role: "member", imageSrc: img("fenixevo/23-24", "pedro-matos") },
+        { name: "Leonor Ribeiro", role: "member", imageSrc: img("fenixevo/23-24", "leonor-ribeiro") },
+        { name: "Rita Mendes",    role: "member", imageSrc: img("fenixevo/23-24", "rita-mendes") },
+        { name: "Diogo Gouveia",  role: "member", imageSrc: img("fenixevo/23-24", "diogo-gouveia") },
       ],
     },
     {
       title: "powertrain",
       members: [
         { name: "Gonçalo Correia",   role: "dep-leader", imageSrc: img("fenixevo/23-24", "goncalo-correia") },
-        { name: "Lourenço Tomé",     role: "member", imageSrc: img("fenixevo/23-24", "lourenco-tome") },
+        { name: "Lourenço Vaz Tomé", role: "member", imageSrc: img("fenixevo/23-24", "lourenco-vaz-tome") },
         { name: "João Vau",          role: "member", imageSrc: img("fenixevo/23-24", "joao-vau") },
-        { name: "Tomás Rebelo",      role: "member", imageSrc: img("fenixevo/23-24", "tomas-rebelo") },
         { name: "João Castro",       role: "member", imageSrc: img("fenixevo/23-24", "joao-castro") },
-        { name: "Henrique Ferreira", role: "member", imageSrc: img("fenixevo/23-24", "henrique-ferreira") },
         { name: "Gustavo Guido",     role: "member", imageSrc: img("fenixevo/23-24", "gustavo-guido") },
         { name: "João Cabral",       role: "member", imageSrc: img("fenixevo/23-24", "joao-cabral") },
         { name: "Ricardo Cascais",   role: "member", imageSrc: img("fenixevo/23-24", "ricardo-cascais") },
         { name: "Bernardo Henriques",role: "member", imageSrc: img("fenixevo/23-24", "bernardo-henriques") },
+        { name: "Carmo Cadilha",     role: "member", imageSrc: img("fenixevo/23-24", "carmo-cadilha") },
       ],
     },
     {
@@ -419,7 +443,6 @@ const fenixEvo_2324: TeamSeason = {
         { name: "Frederico Firmino", role: "dep-leader", imageSrc: img("fenixevo/23-24", "frederico-firmino") },
         { name: "Gonçalo Ribeiro",   role: "member", imageSrc: img("fenixevo/23-24", "goncalo-ribeiro") },
         { name: "Cláudio Ribeiro",   role: "member", imageSrc: img("fenixevo/23-24", "claudio-ribeiro") },
-        // TODO: "David Amaral" is the last row of the 23/24 PDF but has no team listed, so he is not placed anywhere.
       ],
     },
   ],
@@ -427,7 +450,6 @@ const fenixEvo_2324: TeamSeason = {
 
 /* ============================================================
    FS FENIX EVO — 24/25
-   Same members as NOVA EV01 24/25 ("Membros NFS — Lista 24/25")
    ============================================================ */
 const fenixEvo_2425: TeamSeason = {
   seasonLabel: "24/25",
@@ -436,9 +458,11 @@ const fenixEvo_2425: TeamSeason = {
       title: "board",
       members: [
         { name: "Mariana Santos", role: "team-leader", imageSrc: img("fenixevo/24-25", "mariana-santos") },
+        { name: "Diogo Peixe",    role: "team-leader", imageSrc: img("fenixevo/24-25", "diogo-peixe") },
         { name: "Afonso Dinis",   role: "technical-director", imageSrc: img("fenixevo/24-25", "afonso-dinis") },
         { name: "Mariana Inácio", role: "project-manager", imageSrc: img("fenixevo/24-25", "mariana-inacio") },
         { name: "João Balbino",   role: "finance", imageSrc: img("fenixevo/24-25", "joao-balbino") },
+        { name: "Tomás Sousa",    role: "bs-director", imageSrc: img("fenixevo/24-25", "tomas-sousa") },
       ],
     },
     {
@@ -448,9 +472,10 @@ const fenixEvo_2425: TeamSeason = {
         { name: "Ângela Rodrigues",    role: "member", imageSrc: img("fenixevo/24-25", "angela-rodrigues") },
         { name: "Cristiano Almeida",   role: "member", imageSrc: img("fenixevo/24-25", "cristiano-almeida") },
         { name: "Francisco Rodrigues", role: "member", imageSrc: img("fenixevo/24-25", "francisco-rodrigues") },
-        { name: "Mário Fonseca",       role: "member", imageSrc: img("fenixevo/24-25", "mario-fonseca") },
+        { name: "Mário Fonseca",       role: "dep-leader", imageSrc: img("fenixevo/24-25", "mario-fonseca") },
         { name: "Miguel Lourenço",     role: "member", imageSrc: img("fenixevo/24-25", "miguel-lourenco") },
         { name: "Tomás Pinto",         role: "member", imageSrc: img("fenixevo/24-25", "tomas-pinto") },
+        { name: "João Gaspar",         role: "member", imageSrc: img("fenixevo/24-25", "joao-gaspar") },
       ],
     },
     {
@@ -462,25 +487,31 @@ const fenixEvo_2425: TeamSeason = {
         { name: "Joaquim Nascimento", role: "member", imageSrc: img("fenixevo/24-25", "joaquim-nascimento") },
         { name: "Pedro Fidalgo",      role: "member", imageSrc: img("fenixevo/24-25", "pedro-fidalgo") },
         { name: "Rafael Jordão",      role: "member", imageSrc: img("fenixevo/24-25", "rafael-jordao") },
+        { name: "João Rodrigues",     role: "member", imageSrc: img("fenixevo/24-25", "joao-rodrigues") },
       ],
     },
     {
       title: "vehicle-dynamics",
       members: [
         { name: "Gonçalo Ribeiro",   role: "dep-leader", imageSrc: img("fenixevo/24-25", "goncalo-ribeiro") },
+        { name: "André Amorim",      role: "member", imageSrc: img("fenixevo/24-25", "andre-amorim") },
         { name: "José Paúl Marques", role: "member", imageSrc: img("fenixevo/24-25", "jose-paul-marques") },
         { name: "Manuel Santos",     role: "member", imageSrc: img("fenixevo/24-25", "manuel-santos") },
+        { name: "Sergiu Nica",       role: "member", imageSrc: img("fenixevo/24-25", "sergiu-nica") },
       ],
     },
     {
       title: "suspension",
       members: [
         { name: "Vasco Louro",      role: "dep-leader", imageSrc: img("fenixevo/24-25", "vasco-louro") },
-        { name: "Gonçalo Coelho",   role: "member", imageSrc: img("fenixevo/24-25", "goncalo-coelho") },
+        { name: "Gonçalo Coelho",   role: "dep-leader", imageSrc: img("fenixevo/24-25", "goncalo-coelho") },
+        { name: "Guilherme Faria",  role: "member", imageSrc: img("fenixevo/24-25", "guilherme-faria") },
         { name: "Guilherme Gamito", role: "member", imageSrc: img("fenixevo/24-25", "guilherme-gamito") },
         { name: "João Barroso",     role: "member", imageSrc: img("fenixevo/24-25", "joao-barroso") },
+        { name: "João Carvalho",    role: "member", imageSrc: img("fenixevo/24-25", "joao-carvalho") },
         { name: "Pedro Marçal",     role: "member", imageSrc: img("fenixevo/24-25", "pedro-marcal") },
         { name: "Pedro Marques",    role: "member", imageSrc: img("fenixevo/24-25", "pedro-marques") },
+        { name: "Ricardo Ferreira", role: "member", imageSrc: img("fenixevo/24-25", "ricardo-ferreira") },
       ],
     },
     {
@@ -499,6 +530,7 @@ const fenixEvo_2425: TeamSeason = {
         { name: "André Lopes",    role: "member", imageSrc: img("fenixevo/24-25", "andre-lopes") },
         { name: "Jaime Ferreira", role: "member", imageSrc: img("fenixevo/24-25", "jaime-ferreira") },
         { name: "Miguel Torres",  role: "member", imageSrc: img("fenixevo/24-25", "miguel-torres") },
+        { name: "Rodrigo Bugalhão", role: "member", imageSrc: img("fenixevo/24-25", "rodrigo-bugalhao") },
         { name: "Tiago Mega",     role: "member", imageSrc: img("fenixevo/24-25", "tiago-mega") },
         { name: "Tomás Pedreira", role: "member", imageSrc: img("fenixevo/24-25", "tomas-pedreira") },
       ],
@@ -516,11 +548,14 @@ const fenixEvo_2425: TeamSeason = {
         { name: "Ricardo Cascais",     role: "member", imageSrc: img("fenixevo/24-25", "ricardo-cascais") },
         { name: "Rodrigo Mendão",      role: "member", imageSrc: img("fenixevo/24-25", "rodrigo-mendao") },
         { name: "Simão Narciso",       role: "member", imageSrc: img("fenixevo/24-25", "simao-narciso") },
+        { name: "Gustavo Guido",       role: "member", imageSrc: img("fenixevo/24-25", "gustavo-guido") },
       ],
     },
     {
       title: "marketing",
       members: [
+        { name: "Rita Mendes",   role: "dep-leader", imageSrc: img("fenixevo/24-25", "rita-mendes") },
+        { name: "Antonio Oliveira", role: "member", imageSrc: img("fenixevo/24-25", "antonio-oliveira") },
         { name: "Daniel Nunes",  role: "member", imageSrc: img("fenixevo/24-25", "daniel-nunes") },
         { name: "Diogo Gouveia", role: "member", imageSrc: img("fenixevo/24-25", "diogo-gouveia") },
         { name: "Mariana Neves", role: "member", imageSrc: img("fenixevo/24-25", "mariana-neves") },
@@ -531,11 +566,13 @@ const fenixEvo_2425: TeamSeason = {
     {
       title: "logistics",
       members: [
-        { name: "Mariana Ribeiro",    role: "dep-leader", imageSrc: img("fenixevo/24-25", "mariana-ribeiro") },
+        { name: "Maria Borges",       role: "dep-leader", imageSrc: img("fenixevo/24-25", "maria-borges") },
+        { name: "Mariana Ribeiro",    role: "member", imageSrc: img("fenixevo/24-25", "mariana-ribeiro") },
         { name: "Diogo Algarvio",     role: "member", imageSrc: img("fenixevo/24-25", "diogo-algarvio") },
         { name: "Gabriela Gonçalves", role: "member", imageSrc: img("fenixevo/24-25", "gabriela-goncalves") },
+        { name: "Lourenço Lopes",     role: "member", imageSrc: img("fenixevo/24-25", "lourenco-lopes") },
         { name: "Madalena Silva",     role: "member", imageSrc: img("fenixevo/24-25", "madalena-silva") },
-        { name: "Maria Borges",       role: "member", imageSrc: img("fenixevo/24-25", "maria-borges") },
+        { name: "Simão Antunes",      role: "member", imageSrc: img("fenixevo/24-25", "simao-antunes") },
         { name: "Vitor Raimundo",     role: "member", imageSrc: img("fenixevo/24-25", "vitor-raimundo") },
       ],
     },
@@ -553,9 +590,11 @@ const fenixEvo_2425: TeamSeason = {
       title: "corporate-relations",
       members: [
         { name: "Tomás Sousa",   role: "dep-leader", imageSrc: img("fenixevo/24-25", "tomas-sousa") },
+        { name: "Maria Leonor Viegas", role: "member", imageSrc: img("fenixevo/24-25", "maria-leonor-viegas") },
         { name: "Duarte Amaral", role: "member", imageSrc: img("fenixevo/24-25", "duarte-amaral") },
         { name: "Enzo Moreira",  role: "member", imageSrc: img("fenixevo/24-25", "enzo-moreira") },
         { name: "Martim Costa",  role: "member", imageSrc: img("fenixevo/24-25", "martim-costa") },
+        { name: "Vasco Gouveia", role: "member", imageSrc: img("fenixevo/24-25", "vasco-gouveia") },
       ],
     },
   ],

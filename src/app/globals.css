@@ -110,6 +110,12 @@
   }
 }
 
+@layer utilities {
+  .text-muted-foreground.leading-relaxed {
+    color: color-mix(in oklab, var(--foreground) 78%, var(--background));
+  }
+}
+
 @utility text-gradient {
   background: linear-gradient(to right, #19a3ff, #ffffff);
   -webkit-background-clip: text;
